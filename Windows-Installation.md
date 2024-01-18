@@ -39,19 +39,26 @@
 <img width="492" alt="image" src="https://github.com/BroncoDirectMe/Frontend/assets/34526187/e26475d7-8a85-4289-9778-5fb5878badcc"> <br>
 4. Click on the three dots (...) and click Clone Repository.
 
-
+<img width="883" alt="image" src="https://github.com/BroncoDirectMe/Frontend/assets/34526187/afb401ba-5da1-47e3-a9ae-cd6e5d2ede98"> <br>
 5. Paste the following link into the box: `https://github.com/BroncoDirectMe/Frontend.git`
 
 6. Click on the folder icon and select the Project folder.
 
 ### Terminal method (recommended)
 1. Open the folder where you want the project to be located. Ideally, this would be the `Project` folder.
+
+<img width="465" alt="image" src="https://github.com/BroncoDirectMe/Frontend/assets/34526187/a7bae58e-ec24-45ce-8c32-0e7a69753415"> <br>
 2. Right click the File explorer and select "Open in Terminal"
+
+<img width="807" alt="image" src="https://github.com/BroncoDirectMe/Frontend/assets/34526187/847baf14-0a61-4d21-830a-3af5ddd1b486"> <br>
 3. Run `git clone https://github.com/BroncoDirectMe/Frontend.git`
 
 
 
 ## Project Dependency Installation
+
+**Note: Make sure that the Frontend folder is in the bold on the explorer**
+
 1. In VSCode where you opened the project, open a terminal (Terminal > New Terminal)
 2. Run `npm install` to install all the dependencies for the project.
 
@@ -64,13 +71,3 @@
 4. Click the **Load unpacked** button and navigate to your `dist` folder generated in the Frontend folder.
 5. The extension is now installed.
 - **NOTE: You will have to remove / uninstall the extension and re-navigate to your dist folder every time you make changes**
-
-
-
-
-
-
-
-
-
-
