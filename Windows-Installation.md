@@ -10,7 +10,11 @@
 
 ## Configuration
 ### VSCode
+
 1. Install the [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) and [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) extensions.
+<img width="545" alt="image" src="https://github.com/BroncoDirectMe/Frontend/assets/34526187/9faa7e5d-4e41-4245-857a-c5e13e3860c6">
+<img width="1009" alt="image" src="https://github.com/BroncoDirectMe/Frontend/assets/34526187/32e8940e-2f61-4bfd-83d9-2ed887405a26">
+
 2. For Prettier, go to `File > Preferences > Settings` and search for `Format On Save`. Check the box to enable it.
  - File is found at the top left corner of the screen in VSCode. 
 
@@ -23,11 +27,21 @@
 ## Project Installation
 **NOTE:** It's recommended to create a `Project` folder for this project and future projects.
 ### VSCode method (easiest)
+<img width="141" alt="image" src="https://github.com/BroncoDirectMe/Frontend/assets/34526187/1328bbe1-3ebd-41a6-ac88-7b2371824e39"> <br>
 1. If you have a folder called Project, open the folder in VSCode. If not, create a folder called Project and open it in VSCode.
+
+<img width="53" alt="image" src="https://github.com/BroncoDirectMe/Frontend/assets/34526187/f6b2e894-e0b7-4234-a431-0468d1798c12"> <br>
 2. Click on the Source Control icon on the left side of the screen (looks like a branch).
+
+<img width="267" alt="image" src="https://github.com/BroncoDirectMe/Frontend/assets/34526187/0ceb0780-7692-43db-bc76-828d321bf06a"> <br>
 3. Click "Initialize Repository"
+
+<img width="492" alt="image" src="https://github.com/BroncoDirectMe/Frontend/assets/34526187/e26475d7-8a85-4289-9778-5fb5878badcc"> <br>
 4. Click on the three dots (...) and click Clone Repository.
+
+
 5. Paste the following link into the box: `https://github.com/BroncoDirectMe/Frontend.git`
+
 6. Click on the folder icon and select the Project folder.
 
 ### Terminal method (recommended)
