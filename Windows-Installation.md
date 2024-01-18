@@ -56,18 +56,29 @@
 
 
 ## Project Dependency Installation
-
+<img width="332" alt="image" src="https://github.com/BroncoDirectMe/Frontend/assets/34526187/4ea2e78c-ef0a-4cf9-92b4-19bb6653b824"> <br>
 **Note: Make sure that the Frontend folder is in the bold on the explorer**
 
+<img width="258" alt="image" src="https://github.com/BroncoDirectMe/Frontend/assets/34526187/e54f7aed-2362-41c1-b580-01f4acd2a419"> <br>
 1. In VSCode where you opened the project, open a terminal (Terminal > New Terminal)
-2. Run `npm install` to install all the dependencies for the project.
 
+<img width="1014" alt="image" src="https://github.com/BroncoDirectMe/Frontend/assets/34526187/9a7040c8-2ab2-4161-998b-94e94dcf8831"> <br>
+2. Run `npm install` to install all the dependencies for the project.
+- The vulnerabilities warning is intentional unfortunately.
 
 
 ## Testing the Project
+<img width="1017" alt="image" src="https://github.com/BroncoDirectMe/Frontend/assets/34526187/890b79a0-ee47-4146-b86f-756225e5b0ee"> <br>
 1. In VSCode's integrated terminal, run `npm run build`
+
+<img width="1192" alt="image" src="https://github.com/BroncoDirectMe/Frontend/assets/34526187/8503a76b-3efe-4f73-9a79-fb7f8f6463b1"> <br>
 2. Go to `chrome://extensions/` and ensure **Developer mode** is turned on.
+
 3. If you've previously built the extension, remove / uninstall the extension. This includes the production version of the extension (what's currently on the Chrome Webstore).
+
+<img width="860" alt="image" src="https://github.com/BroncoDirectMe/Frontend/assets/34526187/05f4a00c-26bc-4cdc-acfa-b1a5c0f6984b"> <br>
 4. Click the **Load unpacked** button and navigate to your `dist` folder generated in the Frontend folder.
+
+<img width="353" alt="image" src="https://github.com/BroncoDirectMe/Frontend/assets/34526187/311387fc-1bfc-4cfb-ad85-8de72fa7be4c"> <br>
 5. The extension is now installed.
 - **NOTE: You will have to remove / uninstall the extension and re-navigate to your dist folder every time you make changes**
