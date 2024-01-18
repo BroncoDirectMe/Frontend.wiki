@@ -1,4 +1,4 @@
-# Windows Installation (Updated 01-XX-2024)
+# Windows Installation (Updated 01-18-2024)
 
 ## Installation Requirements
 - [Node.JS](https://nodejs.org/en/download/) (LTS Version Recommended) 
