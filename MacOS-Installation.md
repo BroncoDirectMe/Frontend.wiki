@@ -1,4 +1,4 @@
-# MacOS (Intel) Installation (Updated 01-18-2024)
+# MacOS Installation (Updated 01-19-2024)
 
 ## Installation Requirements
 - [Node.JS](https://nodejs.org/en/download/) (LTS Version Recommended) 
