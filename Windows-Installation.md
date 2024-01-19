@@ -67,6 +67,7 @@
 - The vulnerabilities warning is intentional unfortunately.
 
 
+
 ## Testing the Project
 <img width="1017" alt="image" src="https://github.com/BroncoDirectMe/Frontend/assets/34526187/890b79a0-ee47-4146-b86f-756225e5b0ee"> <br>
 1. In VSCode's integrated terminal, run `npm run build`
