@@ -19,7 +19,7 @@
  - File is found at the top left corner of the screen in VSCode. 
 
 ### Git 
-1. Open a terminal (Windows Key and look up "Terminal") and run `git config --global user.name "Your Name"` and `git config --global user.email`
+1. Open a terminal (Command + Space to open Spotlight Search and search for "Terminal") and run `git config --global user.name "Your Name"` and `git config --global user.email`
 2. Confirm that the changes were made by running `git config --global --list`
 
 
@@ -45,13 +45,10 @@
 6. Click on the folder icon and select the Project folder.
 
 ### Terminal method (recommended)
-1. Open the folder where you want the project to be located. Ideally, this would be the `Project` folder.
+![Screen Shot 2024-01-20 at 3 57 41 PM](https://github.com/BroncoDirectMe/Frontend/assets/34526187/809cc691-b330-4561-bac7-69a814f89016) <br>
+1. Right click the folder that you want to have the project files in, ideally in a folder called "Projects," and select `New Terminal at Folder`
 
-<br>
-2. Right click the File explorer and select "Open in Terminal"
-
-<br>
-3. Run `git clone https://github.com/BroncoDirectMe/Frontend.git`
+2. Run `git clone https://github.com/BroncoDirectMe/Frontend.git`
 
 
 
